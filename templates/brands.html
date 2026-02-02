@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Car Brands</title>
+</head>
+<body>
+  <h1>Бренди та моделі</h1>
+
+  {% for b in brands %}
+    <h2>{{ b.name }}</h2>
+    <ul>
+      {% for m in b.models %}
+        <li>{{ m.name }}</li>
+      {% else %}
+        <li><i>Немає моделей</i></li>
+      {% endfor %}
+    </ul>
+    <hr>
+  {% endfor %}
+
+</body>
+</html>
